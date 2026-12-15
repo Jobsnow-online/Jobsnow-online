@@ -1,6 +1,6 @@
 # JobsNowOnline
 
-Open-source tools behind [jobsnowonline.com](https://jobsnowonline.com) — a global job board and CV platform.
+Open-source tools behind [jobsnowonline.com](https://jobsnowonline.com) — a local job board and CV platform.
 
 ## Projects
 
